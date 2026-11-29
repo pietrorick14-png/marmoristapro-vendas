@@ -1460,3 +1460,204 @@ pg('como-transportar-chapa-de-granito',
  ['tamanho-de-chapa-de-granito','como-instalar-bancada-de-granito','como-medir-bancada-de-granito','como-cortar-granito-sem-lascar'],
  'Sempre em pé, cavalete, cinta, ventosa, recorte protegido e escada.',
  data='2026-11-28')
+
+pg('retalho-de-granito-o-que-fazer',
+ 'Retalho de Granito: o que fazer, como guardar e como vender',
+ 'Retalho de granito: o que fazer, como guardar e como vender',
+ 'O que a marmoraria pode fazer com retalho e sobra de granito e mármore: peças que cabem em retalho, como medir e guardar no pátio, como dar preço e vender, e o que fazer com pedra quebrada.',
+ 'Todo plano de corte deixa sobra. Retalho jogado no fundo do pátio é dinheiro parado; retalho medido, anotado e oferecido vira peça pequena vendida com margem boa.',
+ 6,
+ '''
+<h2>Retalho, sobra ou caco?</h2>
+<div class="tab"><table>
+<tr><th>Tipo</th><th>O que é</th><th>Destino</th></tr>
+<tr><td>Retalho bom</td><td>Pedaço retangular inteiro, polido, que ainda dá peça (ex.: 60 × 40 cm ou maior)</td><td>Guardar com medida e oferecer</td></tr>
+<tr><td>Tira</td><td>Pedaço comprido e estreito (5 a 20 cm)</td><td>Saia, rodabanca, filete, soleira estreita, testeira</td></tr>
+<tr><td>Caco</td><td>Pedaço pequeno ou irregular, quebrado</td><td>Piso de retalho, mosaico, ou descarte correto</td></tr>
+</table></div>
+<p>O tamanho mínimo que vale guardar depende das peças que você mais vende. Se você faz muito lavatório de 50 × 45 cm, retalho menor que isso só serve para tira.</p>
+
+<h2>O que fazer com retalho de granito</h2>
+<p>Peças que costumam caber em retalho:</p>
+<ul>
+<li><b>Soleira e peitoril</b> (veja <a href="/dicas/soleira-e-peitoril-de-granito">soleira e peitoril</a>): a peça mais vendida em retalho.</li>
+<li><b>Lavatório pequeno</b> de lavabo e bancada de banheiro estreita.</li>
+<li><b>Nicho</b> de banheiro (fundo, base e laterais saem de tiras; veja <a href="/dicas/nicho-de-granito-para-banheiro">nicho</a>).</li>
+<li><b>Rodabanca, frontão, saia e filete</b> de outra obra com a mesma pedra.</li>
+<li><b>Prateleira</b>, tampo de mesa lateral, tampo de criado-mudo, base de filtro.</li>
+<li><b>Degrau</b> de escada externa curta e pisadeira de jardim.</li>
+<li><b>Tábua de corte, bandeja, porta-copos e descanso de panela</b>: peça pequena que o cliente compra por impulso no balcão ou na entrega.</li>
+<li><b>Piso de retalho</b> (o "caquinho" ou "cacão") em calçada, garagem e área externa, com os cacos.</li>
+</ul>
+<div class="box au"><b>Exemplo:</b> sobrou um retalho de 1,10 × 0,50 m de granito preto depois de uma cozinha. Dá uma soleira de 0,90 × 0,15 m, um peitoril de 1,00 × 0,20 m e ainda uma tira de rodabanca. Anotado no estoque, ele aparece na próxima obra que precisar de preto.</div>
+
+<h2>Como guardar o retalho, passo a passo</h2>
+<ol>
+<li><b>Meça na hora do corte</b>: comprimento × largura × espessura, e a medida útil (descontando canto quebrado).</li>
+<li><b>Escreva na própria pedra</b> com giz de cera ou caneta para pedra: nome da pedra, medida e um número.</li>
+<li><b>Anote numa lista</b> (caderno, planilha ou app) com o mesmo número, a pedra, a medida e onde está no pátio.</li>
+<li><b>Guarde em pé</b>, no cavalete, separado por cor ou por pedra. Retalho deitado em pilha quebra e ninguém acha.</li>
+<li><b>Tire foto</b> com a medida aparecendo: ajuda a mostrar para o cliente pelo WhatsApp.</li>
+<li><b>Revise a cada mês</b>: o que está parado há muito tempo vira promoção ou peça pequena.</li>
+</ol>
+<p>A melhor hora de usar o retalho é no <a href="/dicas/plano-de-corte-de-chapa-de-granito">plano de corte</a>: antes de abrir chapa nova, confira se a peça pequena da obra cabe num retalho que você já tem.</p>
+
+<h2>Qual o preço do retalho de granito?</h2>
+<p>Não existe tabela: cada marmoraria decide. O jeito mais comum é cobrar pelo m² da pedra com desconto, ou um valor fechado por peça pronta. Exemplo (valores só para ilustrar, use os seus):</p>
+<div class="tab"><table>
+<tr><th>Jeito</th><th>Conta</th><th>Valor</th></tr>
+<tr><td>m² com desconto</td><td>0,90 × 0,15 m = 0,135 m² × R$ 300,00 (pedra) com 30% de desconto</td><td>R$ 28,35 de pedra</td></tr>
+<tr><td>Peça pronta</td><td>Soleira de retalho polida, valor fechado</td><td>R$ 80,00</td></tr>
+</table></div>
+<p>Lembre: no retalho a pedra já foi paga pela obra anterior, mas o <b>corte, o polimento e o acabamento</b> custam igual. Desconto vai na pedra, nunca na mão de obra.</p>
+
+<h2>Como vender retalho</h2>
+<ul>
+<li>Status e grupo de WhatsApp com fotos e medidas dos retalhos da semana.</li>
+<li>Um cantinho na loja com peças prontas (tábua, bandeja, soleira) e preço.</li>
+<li>Oferecer ao cliente da obra: "sobrou dessa mesma pedra, quer uma soleira ou um nicho combinando?".</li>
+<li>Avisar arquitetos e pedreiros parceiros: muitos precisam de peça pequena e rápida.</li>
+</ul>
+
+<h2>E mármore quebrado ou caco?</h2>
+<p>Caco pode virar piso de retalho, mosaico ou detalhe de jardim. O que não tem uso vai para descarte de entulho licenciado da sua cidade (confira a regra da prefeitura). Pó e lama do corte não vão para o bueiro.</p>
+
+<h2>Perguntas comuns</h2>
+<p><b>O que fazer com restos de retalhos?</b> Separe por tamanho: retalho bom vira peça pequena, tira vira saia ou rodabanca e caco vira piso de retalho ou descarte correto.</p>
+<p><b>O que fazer com retalhos de mármore?</b> O mesmo do granito, com um cuidado: mármore mancha e risca mais, então prefira peças de banheiro e decoração em vez de bancada de cozinha.</p>
+<p><b>Vale guardar todo retalho?</b> Não. Guarde só o que tem medida de alguma peça que você vende. Pátio cheio de pedra sem uso ocupa espaço e esconde o retalho bom.</p>
+''',
+ ['plano-de-corte-de-chapa-de-granito','soleira-e-peitoril-de-granito','nicho-de-granito-para-banheiro','tamanho-de-chapa-de-granito'],
+ 'Peças que cabem em retalho, como guardar, preço e como vender.',
+ data='2026-11-29')
+
+pg('como-conseguir-clientes-para-marmoraria',
+ 'Como Conseguir Clientes para Marmoraria: 10 jeitos que funcionam',
+ 'Como conseguir clientes para marmoraria: 10 jeitos que funcionam',
+ 'Como captar clientes para marmoraria: perfil da empresa no Google, WhatsApp, Instagram com obras prontas, parceria com arquiteto, pedreiro e loja de material, pós-venda e orçamento rápido.',
+ 'Marmoraria vive de indicação, mas indicação sozinha deixa o mês irregular. Abaixo, 10 jeitos de trazer cliente novo, a maioria sem gastar com anúncio.',
+ 6,
+ '''
+<h2>Antes de tudo: responda rápido</h2>
+<p>Quem pede orçamento de bancada costuma pedir para mais de uma marmoraria. Quem responde primeiro, com preço claro e um desenho da peça, sai na frente. Não adianta trazer cliente novo se o orçamento demora dias.</p>
+
+<h2>1. Perfil da empresa no Google</h2>
+<p>Quem busca "marmoraria perto de mim" vê o mapa primeiro. Crie ou complete o perfil gratuito da empresa no Google: endereço, horário, telefone, WhatsApp, fotos de obras reais e categoria "Marmoraria". Peça para cada cliente satisfeito deixar uma avaliação.</p>
+
+<h2>2. WhatsApp organizado</h2>
+<ul>
+<li>Use o WhatsApp Business com catálogo (cozinha, banheiro, soleira, escada) e mensagem de boas-vindas.</li>
+<li>Poste no status as obras da semana, o antes e depois e os retalhos disponíveis.</li>
+<li>Salve o contato de todo cliente: ele vê seu status e lembra de você quando precisar de novo.</li>
+</ul>
+
+<h2>3. Instagram com obra pronta</h2>
+<p>O que vende é a peça instalada: foto bem iluminada da cozinha pronta, vídeo curto da bancada sendo colocada, da cuba esculpida, da escada. Escreva a cidade na legenda e na bio ("marmoraria em Campinas") para aparecer nas buscas locais.</p>
+
+<h2>4. Parceria com arquitetos e designers</h2>
+<p>Um arquiteto pode trazer várias obras no ano. Leve amostras, entregue o orçamento no prazo, mostre o projeto em 3D e cumpra a data de instalação. Combine por escrito se haverá comissão (RT) e coloque isso no preço.</p>
+
+<h2>5. Pedreiros, marceneiros e lojas de material</h2>
+<p>O marceneiro sabe quando a cozinha planejada vai ficar pronta; o pedreiro sabe quem está reformando. Loja de material de construção e de cubas recebe a pergunta "conhece uma marmoraria?". Deixe cartão, mostruário pequeno e um contato direto.</p>
+
+<h2>6. Construtoras e obras novas</h2>
+<p>Prédio e condomínio novo pedem soleira, peitoril, bancada e escada em quantidade. O preço por peça é mais apertado, mas o volume compensa. Visite os plantões de obra da cidade.</p>
+
+<h2>7. Placa na obra e no carro</h2>
+<p>Durante a instalação, uma placa simples com nome e WhatsApp na frente da casa. O vizinho que está reformando vê. Adesivo no carro ou no caminhão funciona do mesmo jeito.</p>
+
+<h2>8. Pós-venda e indicação</h2>
+<ol>
+<li>Uma semana depois da instalação, mande mensagem perguntando se ficou tudo certo.</li>
+<li>Peça foto da cozinha já usada (com autorização, vira post).</li>
+<li>Peça avaliação no Google e a indicação de alguém que esteja reformando.</li>
+<li>Envie dicas de limpeza (veja <a href="/dicas/como-tirar-mancha-de-granito">como tirar mancha de granito</a>): o cliente lembra de quem ajudou.</li>
+</ol>
+
+<h2>9. Anúncio pago, com cuidado</h2>
+<p>Anúncio no Instagram, Facebook ou Google pode trazer cliente rápido, mas só compensa se você já responde rápido e fecha bem. Comece com pouco, só na sua cidade, com foto de obra real, e anote quantos orçamentos e quantas vendas cada real trouxe.</p>
+
+<h2>10. Orçamento que vende sozinho</h2>
+<p>Orçamento bonito, com a sua logo, o desenho da peça e o que está incluso, é a melhor propaganda: o cliente mostra para a família e para o arquiteto. Veja o <a href="/dicas/modelo-de-orcamento-marmoraria">modelo de orçamento para marmoraria</a>.</p>
+
+<h2>Como saber o que está funcionando</h2>
+<div class="tab"><table>
+<tr><th>Origem</th><th>Orçamentos no mês</th><th>Fechados</th></tr>
+<tr><td>Google</td><td>8</td><td>3</td></tr>
+<tr><td>Indicação</td><td>6</td><td>4</td></tr>
+<tr><td>Arquiteto</td><td>3</td><td>2</td></tr>
+</table></div>
+<p>Números só de exemplo. Pergunte a todo cliente "como você nos conheceu?" e anote. Em três meses você sabe onde vale colocar tempo e dinheiro.</p>
+''',
+ ['como-abrir-uma-marmoraria','modelo-de-orcamento-marmoraria','como-fazer-orcamento-de-bancada-de-granito','quanto-cobrar-instalacao-de-bancada-de-granito'],
+ 'Google, WhatsApp, Instagram, parceiros, indicação e orçamento rápido.',
+ data='2026-11-29')
+
+pg('modelo-de-orcamento-marmoraria',
+ 'Modelo de Orçamento para Marmoraria: o que escrever e exemplo pronto',
+ 'Modelo de orçamento para marmoraria: o que escrever e exemplo pronto',
+ 'Modelo de orçamento de marmoraria com todos os campos: dados da empresa e do cliente, itens com medidas, pedra, acabamentos, recortes, instalação, incluso e não incluso, prazo, validade e forma de pagamento.',
+ 'O cálculo diz quanto cobrar; o modelo de orçamento diz como apresentar. Um orçamento claro evita briga na entrega e ajuda o cliente a escolher você na hora de comparar.',
+ 6,
+ '''
+<h2>O que não pode faltar</h2>
+<ol>
+<li><b>Cabeçalho</b>: nome da marmoraria, logo, CNPJ ou CPF, telefone, WhatsApp, endereço e data.</li>
+<li><b>Cliente</b>: nome, telefone e endereço da obra.</li>
+<li><b>Itens</b>: cada peça numa linha (bancada da cozinha, lavatório, soleiras), com medida, pedra e espessura.</li>
+<li><b>Acabamentos</b>: saia, rodabanca, frontão, tipo de borda, meia-esquadria.</li>
+<li><b>Recortes e furos</b>: cuba, cooktop, torneira, tomada.</li>
+<li><b>Instalação e frete</b>: inclusos ou à parte, escrito com todas as letras.</li>
+<li><b>Incluso e não incluso</b>: cuba, torneira, hidráulica, retirada da pedra velha, entulho.</li>
+<li><b>Valor total</b>, prazo de entrega, validade do orçamento e forma de pagamento.</li>
+<li><b>Desenho ou foto</b> da peça com as medidas, para o cliente conferir antes de aprovar.</li>
+</ol>
+<p>A conta de cada linha (m², saia, recortes, perda de chapa) está em <a href="/dicas/como-fazer-orcamento-de-bancada-de-granito">como fazer orçamento de bancada de granito</a>.</p>
+
+<h2>Modelo pronto (exemplo)</h2>
+<p>Valores só para ilustrar. Troque pelos seus preços.</p>
+<div class="box au"><b>Marmoraria Exemplo</b> · (00) 00000-0000 · Rua Tal, 100<br>
+<b>Orçamento nº 152</b> · Data: 29/11/2026 · Válido até: 14/12/2026<br>
+<b>Cliente:</b> Maria · Obra: Rua das Flores, 25</div>
+<div class="tab"><table>
+<tr><th>Item</th><th>Descrição</th><th>Valor</th></tr>
+<tr><td>Bancada da cozinha</td><td>Granito Preto São Gabriel 2 cm, 2,40 × 0,60 m, saia de 4 cm na frente, rodabanca de 10 cm</td><td>R$ 1.150,00</td></tr>
+<tr><td>Recortes</td><td>Cuba de embutir + cooktop de 4 bocas + furo de torneira</td><td>R$ 280,00</td></tr>
+<tr><td>Soleiras</td><td>3 soleiras de 0,80 × 0,15 m, mesma pedra</td><td>R$ 210,00</td></tr>
+<tr><td>Instalação</td><td>Equipe de 2 pessoas, colagem e silicone</td><td>R$ 350,00</td></tr>
+<tr><td><b>Total</b></td><td></td><td><b>R$ 1.990,00</b></td></tr>
+</table></div>
+<p><b>Incluso:</b> pedra, acabamentos, recortes, entrega e instalação.<br>
+<b>Não incluso:</b> cuba, torneira, ligação hidráulica, retirada da pedra antiga.<br>
+<b>Prazo:</b> 10 dias úteis após a medição na obra.<br>
+<b>Pagamento:</b> 50% na aprovação e 50% na instalação (Pix ou cartão).<br>
+<b>Observação:</b> medidas finais conferidas na obra antes do corte.</p>
+
+<h2>Dicas para o cliente fechar</h2>
+<ul>
+<li><b>Mostre o desenho</b>: o cliente entende uma bancada em 3D muito melhor que uma lista de medidas.</li>
+<li><b>Dê opções de pedra</b> no mesmo orçamento (ex.: um granito mais em conta e um mais nobre). O cliente escolhe entre as suas opções em vez de comparar com outra marmoraria.</li>
+<li><b>Coloque validade</b>: o preço da chapa muda; 7 a 15 dias é o prazo mais visto.</li>
+<li><b>Mande em PDF ou link</b>, não só em mensagem de texto: fica mais profissional e o cliente mostra para a família.</li>
+<li><b>Numere os orçamentos</b> e guarde: quando o cliente voltar meses depois, você acha na hora.</li>
+</ul>
+
+<h2>Planilha, papel ou sistema?</h2>
+<div class="tab"><table>
+<tr><th>Jeito</th><th>Bom para</th><th>Cuidado</th></tr>
+<tr><td>Bloco de papel</td><td>Começar sem custo</td><td>Conta à mão erra fácil e não dá para mandar bonito</td></tr>
+<tr><td>Planilha (Excel ou Google)</td><td>Quem já sabe montar fórmulas</td><td>Bancada em L, U e recortes complicam as fórmulas</td></tr>
+<tr><td>Sistema de orçamento para marmoraria</td><td>Fazer rápido no celular, com desenho e PDF</td><td>Teste antes de assinar</td></tr>
+</table></div>
+
+<h2>Erros que dão problema na entrega</h2>
+<ul>
+<li>Escrever só "bancada de granito" sem medida, pedra e espessura.</li>
+<li>Não dizer se a instalação está inclusa.</li>
+<li>Esquecer a perda de chapa e o recorte da cuba no preço.</li>
+<li>Orçamento sem validade: o cliente aparece seis meses depois querendo o mesmo preço.</li>
+</ul>
+''',
+ ['como-fazer-orcamento-de-bancada-de-granito','calculadora-orcamento-bancada-granito','quanto-cobrar-instalacao-de-bancada-de-granito','como-conseguir-clientes-para-marmoraria'],
+ 'Todos os campos, exemplo pronto, validade, pagamento e incluso.',
+ data='2026-11-29')
