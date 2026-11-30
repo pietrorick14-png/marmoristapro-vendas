@@ -51,3 +51,33 @@ O Trends não dá número exato de buscas; as comparações abaixo são relativa
 - Bancada para churrasqueira (acabamento na boca da churrasqueira)
 - Tipos de acabamento de borda (reto, boleado, meia-cana, chanfrado)
 - Granito para cada cor mais buscada (branco siena, itaúnas, são gabriel...) — busca de cliente
+
+## Rodada de 30/11/2026 (fim da semana 1) — para o plano da semana 2
+
+Fonte: autocompletar do Google (pt-BR, Brasil) + Search Console (Desempenho, 22 a 28/11, filtro /dicas/).
+
+### O que o Search Console já mostrou nas dicas (7 dias)
+- 154 impressões e 1 clique nas páginas de /dicas/ (posição média 11,6 = começo da 2ª página do Google).
+- Páginas que mais aparecem: tipos-de-acabamento-de-borda (31), cuba-esculpida (29), meia-esquadria (20), rodabanca (10),
+  bancada-de-banheiro (8), /dicas/ (8), nicho (7, o 1º clique), como-fazer-orcamento (7), tamanho-de-chapa (7), espessura (6).
+- Buscas que trouxeram: "profundidade cuba esculpida" (5+2), "calculadora do marmorista" (4), "acabamento reto simples granito",
+  "frontão", "nicho de granito para banheiro" (1 clique), "cuba esculpida medidas minimas", "acabamento meia cana granito",
+  "borda de granito", "como fixar bancada suspensa na parede", "marmoraria programar".
+- Ajustes que valem: deixar a **profundidade** bem no topo da página de cuba esculpida (é a busca que mais aparece);
+  uma resposta curta sobre **bancada suspensa na parede** na página de instalação/mão francesa.
+
+### Buscas novas (autocompletar) ainda sem página
+| Prioridade | Busca | O que aparece junto | Página sugerida |
+|---|---|---|---|
+| 1 | bancada de porcelanato | para banheiro com cuba, cozinha, cozinha americana, preto, área gourmet | `bancada-de-porcelanato` (como fazer, espessura, colagem, cuba esculpida em porcelanato) |
+| 1 | tanque de granito | para lavanderia, com cuba de inox, com bancada, com pé, esculpido | `tanque-de-granito-para-lavanderia` |
+| 1 | granito escorrega | granito escovado/levigado/polido escorrega | `granito-antiderrapante-escada-e-piso` (polido x levigado x escovado x flameado) |
+| 2 | granito ou mármore | mais barato, na cozinha, qual a diferença, para banheiro | `granito-ou-marmore` (diferença para explicar ao cliente) |
+| 2 | lavatório de granito | com prateleira, com cuba esculpida, banheiro pequeno | `lavatorio-de-granito-com-prateleira` (sem repetir a de bancada de banheiro) |
+| 2 | nanoglass | preço m2, mancha, branco | `nanoglass-o-que-e` (comparar com quartzo e granito branco) |
+| 2 | granito branco / preto / verde | siena, itaúnas, dallas, são gabriel, verde ubatuba | `tipos-de-granito-mais-usados` (qual usar onde, mancha, absorção — sem preço como fato) |
+| 3 | pia de granito 1,20 | para banheiro com cuba embutida | entra na de medidas de bancada (não criar página só para isso) |
+| 3 | marmorista | salário, o que é, marmorista ou marmoreiro | `o-que-faz-um-marmorista` (curiosidade; atrai quem está entrando no ofício) |
+
+Não criar: "como limpar granito" (já coberto por como-tirar-mancha), "preço do metro de granito" (preço muda por região: só
+como exemplo dentro de páginas existentes).
