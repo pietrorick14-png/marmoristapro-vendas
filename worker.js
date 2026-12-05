@@ -29,8 +29,8 @@ const PAGINA = '<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta na
   + '<body style="margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;box-sizing:border-box;background:#0E1113;color:#ddd;text-align:center;font:16px system-ui,sans-serif">'
   + '<div><h1 style="font-size:20px;margin:0 0 8px">Acesso indisponível</h1><p style="margin:0;opacity:.7">Não foi possível abrir esta página.</p></div></body></html>';
 
-// caminhos das páginas de divulgador (o código de cada um fica na sistema.html, em DIVULG)
-const DIVULG_PAGINAS = new Set(['/ruan']);
+// páginas antigas do divulgador (/sistema e /ruan) foram tiradas em 04/12/2026 a pedido do Pietro: levam para a página principal
+const ANTIGAS = new Set(['/sistema', '/sistema.html', '/ruan', '/ruan/']);
 
 export default {
   async fetch(req, env) {
@@ -42,11 +42,8 @@ export default {
         }
       }
     } catch (_) { /* qualquer erro: deixa passar */ }
-    // página de vendas do divulgador (26/10/2026): /ruan mostra a mesma /sistema; a página lê o caminho e manda o código do
-    // divulgador na compra (compra-site -> metadata.divulg -> stripe-webhook liga a conta a ele e grava a comissão)
     const u = new URL(req.url);
-    if (u.pathname.length > 1 && u.pathname.endsWith('/') && DIVULG_PAGINAS.has(u.pathname.slice(0, -1))) return Response.redirect(u.origin + u.pathname.slice(0, -1) + u.search, 301); // /ruan/ -> /ruan (as fotos são relativas)
-    if (DIVULG_PAGINAS.has(u.pathname)) return env.ASSETS.fetch(new Request(new URL('/sistema' + u.search, u), req));
+    if (ANTIGAS.has(u.pathname)) return Response.redirect(u.origin + '/' + u.search, 301);
     return env.ASSETS.fetch(req);
   },
 };
