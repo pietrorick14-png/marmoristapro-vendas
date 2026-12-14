@@ -14,8 +14,8 @@
 <meta property="og:url" content="https://aplicativo.marmoristapro.online/en/plan/">
 <link rel="icon" type="image/png" sizes="48x48" href="/en/plan/img/favicon-48.png">
 <link rel="preload" as="font" type="font/woff2" href="/en/plan/fonts/pjs-latin-v12.woff2" crossorigin>
-<!-- Meta pixel (same as the English VSL page), to keep tracking the same campaign through checkout -->
-<script src="/radar.js" data-pixels="1446886216978518"></script>
+<!-- Meta pixel do inglês (Marmorista Pro EN, 14/12/2026): o mesmo da VSL em inglês -->
+<script src="/radar.js" data-pixels="1159088330272066" data-moeda="USD"></script>
 <style>
 @font-face{font-family:"Plus Jakarta Sans";src:url(/en/plan/fonts/pjs-latin-v12.woff2) format("woff2");font-weight:200 800;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"PJS fallback";src:local("Arial"),local("ArialMT"),local("Liberation Sans"),local("Roboto");size-adjust:104.6%;ascent-override:99.24%;descent-override:21.22%;line-gap-override:0%}
@@ -87,15 +87,20 @@ h1{text-align:center;font-size:clamp(22px,4vw,30px);font-weight:800;letter-spaci
 <div class="trust"><span>🔒 Secure payment by Stripe</span><span>7-day money-back guarantee</span><span>No contract</span></div>
 
 <script>
+/* 14/12/2026: compra em dólar pela função compra-site do Marmorista (plano pro_usd = US$ 49,99 a cada 30 dias, Stripe em inglês).
+   Leva as marcações do anúncio (utm, com a visita do Radar) e o código do VTurb; o radar.js manda o InitiateCheckout (USD). */
 (function(){
-  // Carries the ad UTMs over to the checkout link (only once the real Stripe link is in place).
+  var FN='https://srtwlmrhtivijkwjxqvn.supabase.co/functions/v1/compra-site',KEY='sb_publishable_o4VnbRkSpR6tPydMncy4mQ_J84Qlmcy';
   var qs=new URLSearchParams(location.search),utm={};
-  ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','src','sck'].forEach(function(k){var v=qs.get(k);if(v)utm[k]=v;});
+  ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','src','sck','ttclid'].forEach(function(k){var v=qs.get(k);if(v)utm[k]=v;});
   Array.prototype.forEach.call(document.querySelectorAll('[data-buy]'),function(a){
-    a.addEventListener('click',function(){
-      var h=a.getAttribute('href')||'';if(!/^https:\/\//.test(h))return;
+    a.addEventListener('click',function(e){
+      e.preventDefault();if(a.dataset.ab)return;a.dataset.ab='1';var t=a.innerHTML;a.innerHTML='Opening checkout…';
+      var volta=function(m){a.innerHTML=m||t;delete a.dataset.ab;if(m)setTimeout(function(){a.innerHTML=t;},4000);};
       if(!utm.src&&/^v3_/.test(String(window.radarVt||'')))utm.src=String(window.radarVt);
-      try{var u=new URL(h);Object.keys(utm).forEach(function(k){if(!u.searchParams.has(k))u.searchParams.set(k,utm[k]);});a.href=u.toString();}catch(e){}
+      fetch(FN,{method:'POST',headers:{'Content-Type':'application/json',apikey:KEY},body:JSON.stringify({acao:'checkout',plano:'pro_usd',metodo:'cartao',utm:utm,funil:'en'})})
+        .then(function(r){return r.json();}).then(function(j){if(j&&j.url){location.href=j.url;setTimeout(function(){volta();},8000);}else volta('Could not open checkout. Try again.');})
+        .catch(function(){volta('No connection. Try again.');});
     });
   });
 })();
