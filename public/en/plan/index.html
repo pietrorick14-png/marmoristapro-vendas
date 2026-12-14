@@ -53,6 +53,11 @@ h1{text-align:center;font-size:clamp(22px,4vw,30px);font-weight:800;letter-spaci
 .trust{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;color:var(--mu2);font-size:12.5px;text-align:center}
 .lock{display:block;font-size:12.5px;font-weight:700;color:var(--au2);margin-top:-2px}
 .cancel{display:block;font-size:13.5px;font-weight:700;color:var(--tx);margin-top:-6px}
+.opts{display:flex;flex-direction:column;gap:10px}
+.plan [hidden]{display:none!important}
+.opts .btn{flex-direction:column;gap:2px;line-height:1.25}
+.opts .btn small{font-size:12.5px;font-weight:600;opacity:.75}
+.opts .q{text-align:center;color:var(--mu);font-size:13px}
 </style>
 </head>
 <body>
@@ -80,7 +85,12 @@ h1{text-align:center;font-size:clamp(22px,4vw,30px);font-weight:800;letter-spaci
       <li><b>Create logins for your employees: as many phones and computers as you want, one login for each employee</b></li>
     </ul>
     <!-- STRIPE LINK GOES HERE -->
-    <a class="btn btn-au" href="#checkout" data-buy="1">GET MARMORISTA PRO</a>
+    <button class="btn btn-au" type="button" data-abrir="1">GET MARMORISTA PRO</button>
+    <div class="opts" hidden>
+      <p class="q">Choose how you want to pay by card:</p>
+      <a class="btn btn-au" href="#checkout" data-buy="mensal">MONTHLY · $49.99/month<small>Card · renews every month</small></a>
+      <a class="btn btn-au" href="#checkout" data-buy="anual">YEARLY · $479/year<small>Card · save $120 vs. paying monthly</small></a>
+    </div>
   </div>
 </div>
 
@@ -93,13 +103,17 @@ h1{text-align:center;font-size:clamp(22px,4vw,30px);font-weight:800;letter-spaci
 (function(){
   var FN='https://srtwlmrhtivijkwjxqvn.supabase.co/functions/v1/checkout-en',KEY='sb_publishable_o4VnbRkSpR6tPydMncy4mQ_J84Qlmcy';
   var qs=new URLSearchParams(location.search),utm={};
+  /* 14/12/2026 (pedido do Pietro): o botão abre a escolha no cartão: mensal (US$ 49,99) e, embaixo, anual (US$ 479) */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-abrir]'),function(b){
+    b.addEventListener('click',function(){var o=b.parentNode.querySelector('.opts');if(!o)return;b.hidden=true;o.hidden=false;var f=o.querySelector('[data-buy]');if(f)f.focus();});
+  });
   ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','src','sck','ttclid'].forEach(function(k){var v=qs.get(k);if(v)utm[k]=v;});
   Array.prototype.forEach.call(document.querySelectorAll('[data-buy]'),function(a){
     a.addEventListener('click',function(e){
       e.preventDefault();if(a.dataset.ab)return;a.dataset.ab='1';var t=a.innerHTML;a.innerHTML='Opening checkout…';
       var volta=function(m){a.innerHTML=m||t;delete a.dataset.ab;if(m)setTimeout(function(){a.innerHTML=t;},4000);};
       if(!utm.src&&/^v3_/.test(String(window.radarVt||'')))utm.src=String(window.radarVt);
-      fetch(FN,{method:'POST',headers:{'Content-Type':'application/json',apikey:KEY},body:JSON.stringify({acao:'site',plano:'mensal',utm:utm})})
+      fetch(FN,{method:'POST',headers:{'Content-Type':'application/json',apikey:KEY},body:JSON.stringify({acao:'site',plano:a.dataset.buy==='anual'?'anual':'mensal',utm:utm})})
         .then(function(r){return r.json();}).then(function(j){if(j&&j.url){location.href=j.url;setTimeout(function(){volta();},8000);}else volta('Could not open checkout. Try again.');})
         .catch(function(){volta('No connection. Try again.');});
     });
