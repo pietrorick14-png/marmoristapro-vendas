@@ -53,11 +53,14 @@ h1{text-align:center;font-size:clamp(22px,4vw,30px);font-weight:800;letter-spaci
 .trust{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;color:var(--mu2);font-size:12.5px;text-align:center}
 .lock{display:block;font-size:12.5px;font-weight:700;color:var(--au2);margin-top:-2px}
 .cancel{display:block;font-size:13.5px;font-weight:700;color:var(--tx);margin-top:-6px}
-.opts{display:flex;flex-direction:column;gap:10px}
-.plan [hidden]{display:none!important}
+.janela{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(0,0,0,.72);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+.janela[hidden]{display:none!important}
+.opts{position:relative;width:100%;max-width:400px;display:flex;flex-direction:column;gap:12px;background:linear-gradient(180deg,var(--s1),var(--bg2));border:1px solid var(--ln);border-radius:22px;padding:26px 20px 20px;box-shadow:0 24px 80px rgba(0,0,0,.6)}
+.opts h3{text-align:center;font-size:19px;font-weight:800;margin:0 26px 2px}
 .opts .btn{flex-direction:column;gap:2px;line-height:1.25}
 .opts .btn small{font-size:12.5px;font-weight:600;opacity:.75}
 .opts .q{text-align:center;color:var(--mu);font-size:13px}
+.opts .fechar{position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.08);color:var(--tx);font-size:20px;line-height:1;cursor:pointer;font-family:inherit}
 </style>
 </head>
 <body>
@@ -86,11 +89,16 @@ h1{text-align:center;font-size:clamp(22px,4vw,30px);font-weight:800;letter-spaci
     </ul>
     <!-- STRIPE LINK GOES HERE -->
     <button class="btn btn-au" type="button" data-abrir="1">GET MARMORISTA PRO</button>
-    <div class="opts" hidden>
-      <p class="q">Choose how you want to pay by card:</p>
-      <a class="btn btn-au" href="#checkout" data-buy="mensal">MONTHLY · $49.99/month<small>Card · renews every month</small></a>
-      <a class="btn btn-au" href="#checkout" data-buy="anual">YEARLY · $479/year<small>Card · save $120 vs. paying monthly</small></a>
-    </div>
+  </div>
+</div>
+
+<div class="janela" id="escolha" hidden>
+  <div class="opts" role="dialog" aria-modal="true" aria-labelledby="escolha-t">
+    <button class="fechar" type="button" data-fechar="1" aria-label="Close">×</button>
+    <h3 id="escolha-t">Choose your plan</h3>
+    <p class="q">Pay by card:</p>
+    <a class="btn btn-au" href="#checkout" data-buy="mensal">MONTHLY · $49.99/month<small>Card · renews every month</small></a>
+    <a class="btn btn-au" href="#checkout" data-buy="anual">YEARLY · $479/year<small>Card · save $120 vs. paying monthly</small></a>
   </div>
 </div>
 
@@ -103,10 +111,17 @@ h1{text-align:center;font-size:clamp(22px,4vw,30px);font-weight:800;letter-spaci
 (function(){
   var FN='https://srtwlmrhtivijkwjxqvn.supabase.co/functions/v1/checkout-en',KEY='sb_publishable_o4VnbRkSpR6tPydMncy4mQ_J84Qlmcy';
   var qs=new URLSearchParams(location.search),utm={};
-  /* 14/12/2026 (pedido do Pietro): o botão abre a escolha no cartão: mensal (US$ 49,99) e, embaixo, anual (US$ 479) */
+  /* 14/12/2026 (pedido do Pietro): o botão abre uma janela com a escolha no cartão: mensal (US$ 49,99) e, embaixo, anual (US$ 479).
+     Fecha no ×, clicando fora ou com Esc. */
+  var jan=document.getElementById('escolha'),de=null;
+  function fecha(){if(!jan||jan.hidden)return;jan.hidden=true;document.documentElement.style.overflow='';if(de)de.focus();}
   Array.prototype.forEach.call(document.querySelectorAll('[data-abrir]'),function(b){
-    b.addEventListener('click',function(){var o=b.parentNode.querySelector('.opts');if(!o)return;b.hidden=true;o.hidden=false;var f=o.querySelector('[data-buy]');if(f)f.focus();});
+    b.addEventListener('click',function(){if(!jan)return;de=b;jan.hidden=false;document.documentElement.style.overflow='hidden';var f=jan.querySelector('[data-buy]');if(f)f.focus();});
   });
+  if(jan){
+    jan.addEventListener('click',function(e){if(e.target===jan||e.target.closest('[data-fechar]'))fecha();});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape')fecha();});
+  }
   ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','src','sck','ttclid'].forEach(function(k){var v=qs.get(k);if(v)utm[k]=v;});
   Array.prototype.forEach.call(document.querySelectorAll('[data-buy]'),function(a){
     a.addEventListener('click',function(e){
