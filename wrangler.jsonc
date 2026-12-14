@@ -7,6 +7,6 @@
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",
-    "run_worker_first": ["/", "/index.html", "/en", "/en/", "/en/index.html", "/en/plan/", "/en/plan/index.html", "/es", "/es/*", "/ruan", "/ruan/", "/sistema", "/sistema.html"]
+    "run_worker_first": ["/", "/index.html", "/en", "/en/", "/en/index.html", "/en/plan/", "/en/plan/index.html", "/es", "/es/", "/es/index.html", "/es/plan/", "/es/plan/index.html", "/ruan", "/ruan/", "/sistema", "/sistema.html"]
   }
 }
