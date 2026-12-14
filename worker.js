@@ -44,6 +44,8 @@ export default {
     } catch (_) { /* qualquer erro: deixa passar */ }
     const u = new URL(req.url);
     if (ANTIGAS.has(u.pathname)) return Response.redirect(u.origin + '/' + u.search, 301);
+    // VSL em inglês ficou 1 dia em /es (14/12/2026); o certo é /en: quem chega pelo /es vai para o mesmo lugar no /en
+    if (u.pathname === '/es' || u.pathname.startsWith('/es/')) return Response.redirect(u.origin + '/en' + u.pathname.slice(3) + u.search, 301);
     return env.ASSETS.fetch(req);
   },
 };
