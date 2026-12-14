@@ -87,10 +87,11 @@ h1{text-align:center;font-size:clamp(22px,4vw,30px);font-weight:800;letter-spaci
 <div class="trust"><span>🔒 Secure payment by Stripe</span><span>7-day money-back guarantee</span><span>No contract</span></div>
 
 <script>
-/* 14/12/2026: compra em dólar pela função compra-site do Marmorista (plano pro_usd = US$ 49,99 a cada 30 dias, Stripe em inglês).
+/* 14/12/2026: compra em dólar pela função checkout-en do Marmorista (acao 'site', plano 'mensal' = US$ 49,99 por mês, Stripe em inglês,
+   tudo liberado; a conta nasce pelo e-mail do pagamento e a senha sai em marmoristapro.online/en/?compra=). Antes: compra-site plano pro_usd.
    Leva as marcações do anúncio (utm, com a visita do Radar) e o código do VTurb; o radar.js manda o InitiateCheckout (USD). */
 (function(){
-  var FN='https://srtwlmrhtivijkwjxqvn.supabase.co/functions/v1/compra-site',KEY='sb_publishable_o4VnbRkSpR6tPydMncy4mQ_J84Qlmcy';
+  var FN='https://srtwlmrhtivijkwjxqvn.supabase.co/functions/v1/checkout-en',KEY='sb_publishable_o4VnbRkSpR6tPydMncy4mQ_J84Qlmcy';
   var qs=new URLSearchParams(location.search),utm={};
   ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','src','sck','ttclid'].forEach(function(k){var v=qs.get(k);if(v)utm[k]=v;});
   Array.prototype.forEach.call(document.querySelectorAll('[data-buy]'),function(a){
@@ -98,7 +99,7 @@ h1{text-align:center;font-size:clamp(22px,4vw,30px);font-weight:800;letter-spaci
       e.preventDefault();if(a.dataset.ab)return;a.dataset.ab='1';var t=a.innerHTML;a.innerHTML='Opening checkout…';
       var volta=function(m){a.innerHTML=m||t;delete a.dataset.ab;if(m)setTimeout(function(){a.innerHTML=t;},4000);};
       if(!utm.src&&/^v3_/.test(String(window.radarVt||'')))utm.src=String(window.radarVt);
-      fetch(FN,{method:'POST',headers:{'Content-Type':'application/json',apikey:KEY},body:JSON.stringify({acao:'checkout',plano:'pro_usd',metodo:'cartao',utm:utm,funil:'en'})})
+      fetch(FN,{method:'POST',headers:{'Content-Type':'application/json',apikey:KEY},body:JSON.stringify({acao:'site',plano:'mensal',utm:utm})})
         .then(function(r){return r.json();}).then(function(j){if(j&&j.url){location.href=j.url;setTimeout(function(){volta();},8000);}else volta('Could not open checkout. Try again.');})
         .catch(function(){volta('No connection. Try again.');});
     });
