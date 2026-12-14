@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Marmorista Pro · Elige tu plan</title>
-<meta name="description" content="Marmorista Pro para marmolerías: proyectos en 3D, presupuestos, planes de corte, dibujos y órdenes de producción. Desde US$ 49,99 al mes.">
+<title>Marmorista Pro · Tu plan</title>
+<meta name="description" content="Marmorista Pro para marmolerías: proyectos en 3D, presupuestos, planes de corte, dibujos y órdenes de producción. US$ 49,99 al mes.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0B0D0F">
 <link rel="canonical" href="https://aplicativo.marmoristapro.online/es/plan/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Marmorista Pro · Elige tu plan">
-<meta property="og:description" content="La aplicación para dueños de marmolerías: proyectos en 3D, presupuestos y planes de corte. Desde US$ 49,99 al mes.">
+<meta property="og:title" content="Marmorista Pro · Tu plan">
+<meta property="og:description" content="La aplicación para dueños de marmolerías: proyectos en 3D, presupuestos y planes de corte. US$ 49,99 al mes.">
 <meta property="og:url" content="https://aplicativo.marmoristapro.online/es/plan/">
 <link rel="icon" type="image/png" sizes="48x48" href="/es/plan/img/favicon-48.png">
 <link rel="preload" as="font" type="font/woff2" href="/es/plan/fonts/pjs-latin-v12.woff2" crossorigin>
@@ -38,6 +38,7 @@ h1{text-align:center;font-size:clamp(22px,4vw,30px);font-weight:800;letter-spaci
 .btn{display:inline-flex;width:100%;align-items:center;justify-content:center;gap:10px;padding:15px 22px;border-radius:14px;font-weight:700;font-size:16px;transition:transform .15s,box-shadow .2s;cursor:pointer;border:0;font-family:inherit}
 .btn-au{background:linear-gradient(180deg,var(--au2),var(--au));color:#1A1400;box-shadow:0 8px 30px rgba(245,184,0,.25),inset 0 1px 0 rgba(255,255,255,.4)}
 .btn-au:hover{transform:translateY(-2px);box-shadow:0 12px 36px rgba(245,184,0,.35)}
+.plans{display:grid;grid-template-columns:1fr;gap:20px;max-width:440px}
 .plan{background:linear-gradient(180deg,var(--s1),var(--bg2));border:1px solid var(--ln);border-radius:24px;padding:28px 24px;display:flex;flex-direction:column;gap:14px;position:relative}
 .plan.top{border-color:var(--au);background:linear-gradient(180deg,rgba(245,184,0,.08),var(--s1) 40%);z-index:1;animation:gl 3.6s ease-in-out infinite}
 @keyframes gl{0%,100%{box-shadow:0 20px 60px rgba(245,184,0,.14),0 0 0 0 rgba(245,184,0,0)}50%{box-shadow:0 28px 90px rgba(245,184,0,.32),0 0 0 4px rgba(245,184,0,.2)}}
@@ -60,11 +61,6 @@ h1{text-align:center;font-size:clamp(22px,4vw,30px);font-weight:800;letter-spaci
 .opts .btn small{font-size:12.5px;font-weight:600;opacity:.75}
 .opts .q{text-align:center;color:var(--mu);font-size:13px}
 .opts .fechar{position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.08);color:var(--tx);font-size:20px;line-height:1;cursor:pointer;font-family:inherit}
-.plans{display:grid;grid-template-columns:1fr;gap:20px;max-width:900px}
-@media(min-width:760px){.plans{grid-template-columns:1fr 1fr;align-items:stretch}}
-.btn-gh{background:transparent;color:var(--tx);border:1px solid var(--ln2)}
-.btn-gh:hover{transform:translateY(-2px);border-color:var(--au)}
-.pg-badge{display:inline-block;padding:4px 10px;border-radius:999px;background:linear-gradient(135deg,#FFD35A,#E0A100);color:#1A1405;font-size:11px;font-weight:900;letter-spacing:.02em;align-self:flex-start}
 </style>
 </head>
 <body>
@@ -72,14 +68,14 @@ h1{text-align:center;font-size:clamp(22px,4vw,30px);font-weight:800;letter-spaci
 <div class="logo"><b>Marmorista</b> Pro</div>
 
 <div class="w">
-  <h1>Elige tu plan</h1>
+  <h1>Tu plan</h1>
   <p class="sub">Acceso inmediato. Pago con tarjeta.</p>
 </div>
 
 <div class="w plans">
-  <div class="plan">
-    <h3>Individual</h3>
-    <p class="ds">Para el dueño que presupuesta y vende solo. 1 celular + 1 computadora.</p>
+  <div class="plan top">
+    <h3>Marmorista Pro</h3>
+    <p class="ds">Un solo plan, con todo incluido, para ti y para tu equipo.</p>
     <div class="pr"><b>US$ 49,99</b><span>/mes</span></div>
     <span class="lock">🔒 Tu precio queda fijo mientras sigas suscrito</span>
     <span class="cancel">Cancela cuando quieras</span>
@@ -87,64 +83,41 @@ h1{text-align:center;font-size:clamp(22px,4vw,30px);font-weight:800;letter-spaci
       <li><b>Acceso completo a Marmorista Pro</b></li>
       <li>Proyectos en 3D y presupuestos listos para mandar a tu cliente</li>
       <li>Enlace para que el cliente vea y apruebe desde donde esté</li>
-      <li>Plan de corte de la placa: menos desperdicio de piedra</li>
+      <li>Plan de corte de la placa</li>
       <li>Dibujos técnicos y dibujo del proyecto en PDF</li>
       <li>Orden de producción completa para el taller</li>
-      <li>Control de retazos, clientes y obras</li>
-      <li>Funciona en el celular y en la computadora</li>
-      <li><b>1 celular + 1 computadora</b></li>
+      <li>Costos, clientes, inventario y retazos</li>
+      <li><b>Crea accesos para tu equipo: todos los celulares y computadoras que quieras, un acceso para cada empleado</b></li>
     </ul>
-    <button class="btn btn-gh" type="button" data-abrir="pro">QUIERO EL INDIVIDUAL</button>
-  </div>
-  <div class="plan top">
-    <span class="pg-badge">EL MÁS COMPLETO</span>
-    <h3>Equipo</h3>
-    <p class="ds">Para la marmolería que ya tiene equipo y quiere vender más, más rápido.</p>
-    <div class="pr"><b>US$ 59,99</b><span>/mes</span></div>
-    <span class="lock">🔒 Tu precio queda fijo mientras sigas suscrito</span>
-    <span class="cancel">Cancela cuando quieras</span>
-    <ul>
-      <li><b>Todo lo del plan Individual</b> (3D, presupuestos, plan de corte, dibujos, todo)</li>
-      <li><b>Dispositivos ilimitados: todos los celulares y computadoras que quieras</b></li>
-      <li>Un acceso propio para cada empleado</li>
-      <li>Obras y proyectos compartidos con todo el equipo</li>
-      <li>Orden de producción directo al taller</li>
-    </ul>
-    <button class="btn btn-au" type="button" data-abrir="equipe">QUIERO EL EQUIPO</button>
+    <button class="btn btn-au" type="button" data-abrir="1">QUIERO MARMORISTA PRO</button>
   </div>
 </div>
 
 <div class="janela" id="escolha" hidden>
   <div class="opts" role="dialog" aria-modal="true" aria-labelledby="escolha-t">
     <button class="fechar" type="button" data-fechar="1" aria-label="Cerrar">×</button>
-    <h3 id="escolha-t">Plan Individual</h3>
+    <h3 id="escolha-t">Elige cómo pagar</h3>
     <p class="q">Pago con tarjeta:</p>
-    <a class="btn btn-au" href="#checkout" data-buy="mensal"><span>MENSUAL · <span data-m>US$ 49,99/mes</span></span></a>
-    <a class="btn btn-au" href="#checkout" data-buy="anual"><span>ANUAL · <span data-a>US$ 479/año</span></span><small data-e>Ahorras US$ 120 frente al mensual</small></a>
+    <a class="btn btn-au" href="#checkout" data-buy="mensal">MENSUAL · US$ 49,99/mes</a>
+    <a class="btn btn-au" href="#checkout" data-buy="anual">ANUAL · US$ 479/año<small>Ahorras US$ 120 frente al mensual</small></a>
   </div>
 </div>
 
 <div class="trust"><span>🔒 Pago seguro con Stripe</span><span>Garantía de 7 días: te devolvemos tu dinero</span><span>Sin contrato</span></div>
 
 <script>
-/* 14/12/2026: compra em dólar pela função checkout-es (acao 'site'; plano 'pro' | 'pro_anual' | 'equipe' | 'equipe_anual';
-   Stripe em espanhol, só cartão). A conta nasce pelo e-mail do pagamento e a senha sai em marmoristapro.online/es/?compra=.
-   Cada botão abre a janela com a escolha mensal / anual daquele plano. Fecha no ×, clicando fora ou com Esc.
-   Leva as marcações do anúncio (utm, com a visita do Radar); o radar.js manda o InitiateCheckout (USD). */
+/* 14/12/2026 (Pietro mudou para plano único): compra em dólar pela função checkout-es (acao 'site'; plano 'equipe' = US$ 49,99/mês,
+   'equipe_anual' = US$ 479/ano; Stripe em espanhol, só cartão, tudo liberado, acessos ilimitados). A conta nasce pelo e-mail do
+   pagamento e a senha sai em marmoristapro.online/es/?compra=. Leva as marcações do anúncio (utm, com a visita do Radar);
+   o radar.js manda o InitiateCheckout (USD). */
 (function(){
   var FN='https://srtwlmrhtivijkwjxqvn.supabase.co/functions/v1/checkout-es',KEY='sb_publishable_o4VnbRkSpR6tPydMncy4mQ_J84Qlmcy';
-  var PL={pro:{t:'Plan Individual',m:'US$ 49,99/mes',a:'US$ 479/año',e:'Ahorras US$ 120 frente al mensual'},
-          equipe:{t:'Plan Equipo',m:'US$ 59,99/mes',a:'US$ 575/año',e:'Ahorras US$ 144 frente al mensual'}};
-  var qs=new URLSearchParams(location.search),utm={},plano='pro';
+  var qs=new URLSearchParams(location.search),utm={};
+  /* O botão abre a janela com a escolha no cartão: mensal (US$ 49,99) e, embaixo, anual (US$ 479). Fecha no ×, fora ou Esc. */
   var jan=document.getElementById('escolha'),de=null;
   function fecha(){if(!jan||jan.hidden)return;jan.hidden=true;document.documentElement.style.overflow='';if(de)de.focus();}
   Array.prototype.forEach.call(document.querySelectorAll('[data-abrir]'),function(b){
-    b.addEventListener('click',function(){
-      if(!jan)return;plano=b.dataset.abrir==='equipe'?'equipe':'pro';var P=PL[plano];
-      jan.querySelector('#escolha-t').textContent=P.t;jan.querySelector('[data-m]').textContent=P.m;
-      jan.querySelector('[data-a]').textContent=P.a;jan.querySelector('[data-e]').textContent=P.e;
-      de=b;jan.hidden=false;document.documentElement.style.overflow='hidden';var f=jan.querySelector('[data-buy]');if(f)f.focus();
-    });
+    b.addEventListener('click',function(){if(!jan)return;de=b;jan.hidden=false;document.documentElement.style.overflow='hidden';var f=jan.querySelector('[data-buy]');if(f)f.focus();});
   });
   if(jan){
     jan.addEventListener('click',function(e){if(e.target===jan||e.target.closest('[data-fechar]'))fecha();});
@@ -154,10 +127,9 @@ h1{text-align:center;font-size:clamp(22px,4vw,30px);font-weight:800;letter-spaci
   Array.prototype.forEach.call(document.querySelectorAll('[data-buy]'),function(a){
     a.addEventListener('click',function(e){
       e.preventDefault();if(a.dataset.ab)return;a.dataset.ab='1';var t=a.innerHTML;a.textContent='Abriendo el pago…';
-      var volta=function(m){if(m){a.textContent=m;setTimeout(function(){a.innerHTML=t;},4000);}else a.innerHTML=t;delete a.dataset.ab;};
+      var volta=function(m){a.innerHTML=m||t;delete a.dataset.ab;if(m)setTimeout(function(){a.innerHTML=t;},4000);};
       if(!utm.src&&/^v3_/.test(String(window.radarVt||'')))utm.src=String(window.radarVt);
-      var pl=plano+(a.dataset.buy==='anual'?'_anual':'');
-      fetch(FN,{method:'POST',headers:{'Content-Type':'application/json',apikey:KEY},body:JSON.stringify({acao:'site',plano:pl,utm:utm})})
+      fetch(FN,{method:'POST',headers:{'Content-Type':'application/json',apikey:KEY},body:JSON.stringify({acao:'site',plano:a.dataset.buy==='anual'?'equipe_anual':'equipe',utm:utm})})
         .then(function(r){return r.json();}).then(function(j){if(j&&j.url){location.href=j.url;setTimeout(function(){volta();},8000);}else volta('No se pudo abrir el pago. Intenta de nuevo.');})
         .catch(function(){volta('Sin conexión. Intenta de nuevo.');});
     });
